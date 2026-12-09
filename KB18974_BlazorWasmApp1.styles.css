@@ -1,0 +1,26 @@
+/* /App.razor.rz.scp.css */
+.container[b-g1k6gcyap9] {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h1[b-g1k6gcyap9] {
+    font-size: 1.5rem;
+}
+
+.sample[b-g1k6gcyap9] {
+    margin-top: 2rem;
+}
+
+.sample h2[b-g1k6gcyap9] {
+    font-size: 1.1rem;
+}
+
+.bound-value[b-g1k6gcyap9] {
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background-color: #f2f2f2;
+    font-family: monospace;
+    white-space: pre;
+}
