@@ -1,1 +1,25 @@
-﻿
+﻿.container {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+
+.sample {
+    margin-top: 2rem;
+}
+
+.sample h2 {
+    font-size: 1.1rem;
+}
+
+.bound-value {
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background-color: #f2f2f2;
+    font-family: monospace;
+    white-space: pre;
+}

@@ -1,24 +1,25 @@
-﻿<!--
-    If you want to enable Blazor routing, you should remove all of this contents,
-    and uncomment the below line. (See also: https://docs.microsoft.com/aspnet/core/blazor/routing )
+﻿<div class="container">
 
-<Router AppAssembly="@typeof(App).Assembly">
-    <Found Context="routeData">
-        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)" />
-        <FocusOnNavigate RouteData="@routeData" Selector="h1" />
-    </Found>
-    <NotFound>
-        <PageTitle>Not found</PageTitle>
-        <LayoutView Layout="@typeof(MainLayout)">
-            <p role="alert">Sorry, there's nothing at this address.</p>
-        </LayoutView>
-    </NotFound>
-</Router>
--->
+    <h1>IgbInput – 入力内容をリアルタイムにバインド変数に反映する</h1>
 
-<div style="text-align: center;">
-    <IgbChip Size="SizableComponentSize.Large" Selectable="false">Welcome to Ignite UI for Blazor</IgbChip>
+    <section class="sample">
+        <h2>1. <code>@@bind-Value</code> のみ</h2>
+        <p>入力欄からフォーカスが外れたときなど、change イベントのタイミングでだけ変数に反映されます。</p>
+        <IgbInput Label="ここに入力してください" @bind-Value="_value1" />
+        <div class="bound-value">_value1 = "@_value1"</div>
+    </section>
+
+    <section class="sample">
+        <h2>2. <code>@@bind-Value</code> + <code>@@bind-Value:event="ValueChanging"</code></h2>
+        <p>キー入力などのたびに、リアルタイムで変数に反映されます。</p>
+        <IgbInput Label="ここに入力してください" @bind-Value="_value2" @bind-Value:event="ValueChanging" />
+        <div class="bound-value">_value2 = "@_value2"</div>
+    </section>
+
 </div>
 
 @code {
+    private string _value1 = "";
+
+    private string _value2 = "";
 }
